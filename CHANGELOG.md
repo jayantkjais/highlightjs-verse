@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Fix Node ESM loading and conditional TypeScript declarations. CommonJS TypeScript consumers now receive the callable `require` export directly rather than a misleading `.default` property. The existing CDN build URLs remain available.
+
 All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/), and this project adheres to [Semantic Versioning](https://semver.org/).
